@@ -286,11 +286,7 @@ export default function Preloader() {
   }
 
   return (
-    <div
-      ref={rootRef}
-      className={`sitePreloader${isExiting ? " is-exiting" : ""}`}
-      aria-hidden="true"
-    >
+    <div ref={rootRef} className={`sitePreloader${isExiting ? " is-exiting" : ""}`} aria-hidden="true" >
       <div className="sitePreloaderBackdrop" />
 
       <div className="sitePreloaderStage">

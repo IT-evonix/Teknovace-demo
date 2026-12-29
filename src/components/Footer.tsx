@@ -259,7 +259,7 @@ const Footer = () => {
       <style>{footerRevealStyles}</style>
       <div ref={lineRef} className="SiteFooterRevealLine" aria-hidden="true" />
       <div className="SiteFooterLocations">
-        <div className="container">
+        <div className="container" style={{ position: "relative", zIndex: 1 }}>
           <div className="SiteFooterLocationsInner">
             <p className="SiteFooterAddress">
               <Image src="/images/location.svg" alt="" width={18} height={26} />

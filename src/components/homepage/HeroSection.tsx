@@ -143,7 +143,7 @@ export default function HeroSection() {
                 </div>
                 <div ref={subRef} className="banner_text2 mb-4">
                   Explore advanced interior and exterior coating solutions
-                  crafted to elevate aesthetics and protect surfaces.
+                  crafted to elevate aesthetics and protect surfaces..
                 </div>
                 <div ref={ctaRef} className="banner_cta">
                   <Link href="/solutions" className="heroPrimaryBtn">

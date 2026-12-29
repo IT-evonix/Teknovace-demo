@@ -507,6 +507,10 @@
     grid-template-columns: 1fr 1fr;
   }
 
+.AreasofExpertiseImage {
+  aspect-ratio: 533 / 650;
+}
+  
   .AreasofExpertiseContent {
     padding: 20px;
   }
@@ -617,6 +621,15 @@
   .OurTrustedPartnersContent h2 {
     font-size: 20px;
   }
+  
+  .OurTrustedPartnersReadMore{
+  opacity: 1;
+  transform: translateY(0) !important;
+  pointer-events: auto;
+  background-color: var(--button-red-color);
+  color: #ffffff;
+  margin: 20px 0;
+}
 
   /* Our Trusted Partners End Here */
 }

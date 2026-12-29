@@ -130,6 +130,34 @@ export default function HeroSection() {
         <div className="row">
           <div className="col-lg-12">
             <div className="banner_mainbox">
+              
+              <div ref={redRef} className="banner_redimg">
+                <Image
+                  src="/images/home/banner-red2.png"
+                  alt=""
+                  width={1800}
+                  height={1800}
+                  priority
+                />
+              </div>
+              <div ref={backRef} className="banner_backimg">
+                <Image
+                  src="/images/home/wall.png"
+                  alt=""
+                  width={1800}
+                  height={1800}
+                  priority
+                />
+              </div>
+              <div ref={sofaRef} className="banner_sofaimg">
+                <Image
+                  src="/images/home/sofa3.png"
+                  alt=""
+                  width={1800}
+                  height={1800}
+                  priority
+                />
+              </div>
               <div className="banner_textbox">
                 <div className="banner_text1_clip">
                   <div ref={line1Ref} className="banner_text1">
@@ -151,33 +179,7 @@ export default function HeroSection() {
                   </Link>
                 </div>
               </div>
-              <div ref={redRef} className="banner_redimg">
-                <Image
-                  src="/images/home/banner-red.png"
-                  alt=""
-                  width={1800}
-                  height={1800}
-                  priority
-                />
-              </div>
-              <div ref={backRef} className="banner_backimg">
-                <Image
-                  src="/images/home/wall3.png"
-                  alt=""
-                  width={1800}
-                  height={1800}
-                  priority
-                />
-              </div>
-              <div ref={sofaRef} className="banner_sofaimg">
-                <Image
-                  src="/images/home/sofa3.png"
-                  alt=""
-                  width={1800}
-                  height={1800}
-                  priority
-                />
-              </div>
+
             </div>
           </div>
         </div>

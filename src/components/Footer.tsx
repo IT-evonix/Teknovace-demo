@@ -346,8 +346,8 @@ const Footer = () => {
                     height={24}
                   />
                   <a href="tel:+919765069184">
-                    Connect with us
-                    <br />
+                    {/* Connect with us
+                    <br /> */}
                     +91 9765069184
                   </a>
                 </li>

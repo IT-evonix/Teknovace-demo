@@ -484,7 +484,7 @@ max-width: 140px;
 
   .site-header__logo {
     position: static;
-    width: clamp(168px, 43vw, 300px);
+    width: clamp(260px, 43vw, 300px);
     transform: none;
   }
 
@@ -564,7 +564,7 @@ max-width: 140px;
 @media (max-width: 767.98px) {
   .site-header__main,
   .site-header.is-sticky.is-menu-open .site-header__main {
-    height: 68px;
+    height: 100px;
   }
 
   .site-header__main-inner {
@@ -590,9 +590,7 @@ max-width: 140px;
 }
 
 @media (max-width: 575.98px) {
-  .site-header__logo {
-    width: clamp(160px, 43vw, 245px);
-  }
+  
 
   .site-header__main-inner {
     padding-right: 14px;
@@ -615,19 +613,14 @@ max-width: 140px;
 }
 
 @media (max-width: 479.98px) {
-  .site-header__main,
-  .site-header.is-sticky.is-menu-open .site-header__main {
-    height: 64px;
-  }
+
 
   .site-header__main-inner {
     padding-right: 10px;
     padding-left: 10px;
   }
 
-  .site-header__logo {
-    width: clamp(155px, 43vw, 205px);
-  }
+  
 
   .site-header__controls {
     gap: 2px;
@@ -685,6 +678,25 @@ max-width: 140px;
 .SiteFooterLocations {
   color: #ffffff;
   background-color: #202020;
+  position: relative;
+  overflow: hidden;
+}
+
+.SiteFooterLocations::after{
+  content: "";
+width: 400px;
+  height: 100%;
+  margin: 0 0 0 -500px;
+  transition-duration: 1s;
+  display: block;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  clip-path: polygon(45% 0%, 65% 0%, 45% 100%, 25% 100%);
+  background-color: #90162a;
+}
+.SiteFooterLocations:hover::after{
+  margin: 0 0 0 110%;
 }
 
 .SiteFooterLocationsInner {
@@ -694,6 +706,8 @@ max-width: 140px;
   align-items: center;
   gap: 28px;
 }
+
+
 
 .SiteFooterAddress {
   display: flex;
@@ -811,7 +825,7 @@ max-width: 140px;
 .SiteFooterGroup a {
   display: flex;
   align-items: baseline;
-  gap: 8px;
+  gap: 4px;
   color: #161616;
   font-size: var(--font-base);
   font-weight: var(--font-light);
@@ -837,7 +851,7 @@ max-width: 140px;
 .SiteFooterHelp li {
   display: flex;
   align-items: center;
-  gap: 18px;
+  gap: 10px;
 }
 
 .SiteFooterHelp li img {
@@ -959,7 +973,7 @@ max-width: 140px;
 
   .SiteFooterGroup a,
   .SiteFooterHelp a {
-    font-size: 16px;
+    font-size: 15px;
   }
 
   .SiteFooterBottomInner {
@@ -974,6 +988,7 @@ max-width: 140px;
 
   .SiteFooterGrid {
     gap: 28px 18px;
+    padding: 0 10px;
   }
 
   .SiteFooterAddress {
@@ -1704,7 +1719,7 @@ position: absolute;
   width:1000px;
   height: auto;
   position: absolute;
-  bottom: 0;
+  top: 40%;
   right: 0;
   transform-origin: right bottom;
 }
@@ -1754,24 +1769,14 @@ position: absolute;
     overflow: hidden;
   }
 
-  .banner_mainbox {
-    float: none;
-    min-height: 500px;
-  }
-
-  .banner_textbox {
-    margin: 64px 0 0 40px;
-    max-width: 440px;
-  }
+  
+  
 
   .banner_text1_clip.mb-5 {
     margin-bottom: 24px !important;
   }
 
-  .banner_text1 {
-    font-size: 54px;
-    line-height: 54px;
-  }
+  
 
   .banner_backimg img,
   .banner_redimg img {
@@ -1781,20 +1786,19 @@ position: absolute;
     object-position: right center;
   }
 
-  .banner_sofaimg {
-    width: 72%;
-  }
+  
 }
 
 @media (max-width: 991.98px) {
-  .banner_mainbox {
-    min-height: 450px;
-    border-radius: 24px;
+
+  .banner_text1 {
+    font-size: 41px;
+    line-height: 45px;
   }
 
-  .banner_textbox {
-    margin: 44px 28px 0;
+  .banner_textbox{
     max-width: 430px;
+    margin: 70% 28px 0;
   }
 
   .banner_text1_clip.mb-5 {
@@ -1805,10 +1809,7 @@ position: absolute;
     margin-bottom: 20px !important;
   }
 
-  .banner_text1 {
-    font-size: 44px;
-    line-height: 46px;
-  }
+
 
   .banner_text2 {
     font-size: 16.5px;
@@ -1820,24 +1821,17 @@ position: absolute;
     object-position: 78% center;
   }
 
-  .banner_sofaimg {
-    width: 70%;
-  }
+  
 }
 
 @media (max-width: 767.98px) {
-  .banner_mainbox {
-    min-height: 0;
-    padding-bottom: clamp(220px, 56vw, 310px);
-    border-radius: 20px;
-    background-color: #f4f2ef;
+  .banner_mainbox{
+    min-height: 540px;
+    background-color: #de262b;
+    color: #fff;
   }
 
-  .banner_textbox {
-    margin: 0;
-    padding: 32px 20px 18px;
-    max-width: 100%;
-  }
+  
 
   .banner_text1_clip.mb-5 {
     margin-bottom: 14px !important;
@@ -1845,12 +1839,7 @@ position: absolute;
 
   .banner_text2.mb-4 {
     margin-bottom: 18px !important;
-  }
-
-  .banner_text1 {
-    font-size: 36px;
-    line-height: 38px;
-  }
+  }  
 
   .banner_text2 {
     font-size: 15.5px;
@@ -1860,8 +1849,6 @@ position: absolute;
 
   .banner_backimg,
   .banner_redimg {
-    top: auto;
-    bottom: 0;
     height: clamp(225px, 57vw, 320px);
   }
 
@@ -1873,21 +1860,22 @@ position: absolute;
     object-position: 70% bottom;
   }
 
+  .banner_textbox{
+    margin: 75% 28px 0;
+  }
   .banner_sofaimg {
     width: 94%;
     max-width: 520px;
+    top: 30%;
+  }
+  .banner_sofaimg {
+    top: 24%;
   }
 }
 
 @media (max-width: 479.98px) {
-  .banner_mainbox {
-    padding-bottom: clamp(210px, 58vw, 250px);
-    border-radius: 18px;
-  }
+  
 
-  .banner_textbox {
-    padding: 26px 16px 14px;
-  }
 
   .banner_text1_clip.mb-5 {
     margin-bottom: 12px !important;
@@ -1895,21 +1883,16 @@ position: absolute;
 
   .banner_text2.mb-4 {
     margin-bottom: 16px !important;
-  }
-
-  .banner_text1 {
-    font-size: 32px;
-    line-height: 34px;
-  }
+  }  
 
   .banner_text2 {
     font-size: 14.5px;
   }
 
   .banner_cta .heroPrimaryBtn {
-    width: auto;
-    padding: 12px 20px;
-    font-size: 14.5px;
+  width: auto;
+    background-color: #fff;
+    color: #000;
   }
 
   .banner_backimg,
@@ -1917,15 +1900,14 @@ position: absolute;
     height: clamp(210px, 58vw, 260px);
   }
 
-  .banner_backimg img,
-  .banner_redimg img {
-    object-position: 68% bottom;
-  }
-
-  .banner_sofaimg {
-    width: 100%;
-  }
-}
 /* Main Banner Responsive End Here */
+  
+.SiteFooterGroup ul,
+.SiteFooterHelp ul {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2px;
+}
+
+}
 
 /* ----------MAIN-BANNER-SECTION-END--------- */

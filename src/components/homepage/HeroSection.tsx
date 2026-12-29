@@ -130,30 +130,10 @@ export default function HeroSection() {
         <div className="row">
           <div className="col-lg-12">
             <div className="banner_mainbox">
-              <div className="banner_textbox">
-                <div className="banner_text1_clip">
-                  <div ref={line1Ref} className="banner_text1">
-                    Surfaces That
-                  </div>
-                </div>
-                <div className="banner_text1_clip mb-5">
-                  <div ref={line2Ref} className="banner_text1">
-                    Inspire
-                  </div>
-                </div>
-                <div ref={subRef} className="banner_text2 mb-4">
-                  Explore advanced interior and exterior coating solutions
-                  crafted to elevate aesthetics and protect surfaces.
-                </div>
-                <div ref={ctaRef} className="banner_cta">
-                  <Link href="/solutions" className="heroPrimaryBtn">
-                    <span>Explore Our Solutions</span>
-                  </Link>
-                </div>
-              </div>
+              
               <div ref={redRef} className="banner_redimg">
                 <Image
-                  src="/images/home/banner-red.png"
+                  src="/images/home/banner-red2.png"
                   alt=""
                   width={1800}
                   height={1800}
@@ -162,7 +142,7 @@ export default function HeroSection() {
               </div>
               <div ref={backRef} className="banner_backimg">
                 <Image
-                  src="/images/home/wall3.png"
+                  src="/images/home/wall.png"
                   alt=""
                   width={1800}
                   height={1800}
@@ -178,6 +158,28 @@ export default function HeroSection() {
                   priority
                 />
               </div>
+              <div className="banner_textbox">
+                <div className="banner_text1_clip">
+                  <div ref={line1Ref} className="banner_text1">
+                    Surfaces That
+                  </div>
+                </div>
+                <div className="banner_text1_clip mb-5">
+                  <div ref={line2Ref} className="banner_text1">
+                    Inspire
+                  </div>
+                </div>
+                <div ref={subRef} className="banner_text2 mb-4">
+                  Explore advanced interior and exterior coating solutions
+                  crafted to elevate aesthetics and protect surfaces..
+                </div>
+                <div ref={ctaRef} className="banner_cta">
+                  <Link href="/solutions" className="heroPrimaryBtn">
+                    <span>Explore Our Solutions</span>
+                  </Link>
+                </div>
+              </div>
+
             </div>
           </div>
         </div>

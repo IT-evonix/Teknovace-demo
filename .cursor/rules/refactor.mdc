@@ -1,0 +1,16 @@
+---
+description: Scoped module refactoring workflow
+alwaysApply: false
+---
+
+Refactor only the selected module.
+
+Do not:
+- Change business logic.
+- Rename APIs.
+- Change folder structure.
+
+Improve:
+- Readability
+- Duplication
+- Maintainability

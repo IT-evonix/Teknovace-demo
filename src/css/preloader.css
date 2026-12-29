@@ -1,0 +1,113 @@
+/* Preloader Start Here */
+html:not([data-preloader="active"]) .sitePreloader {
+  display: none;
+}
+
+.sitePreloader {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: auto;
+  overflow: hidden;
+  contain: layout style paint;
+}
+
+.sitePreloader.is-exiting {
+  pointer-events: none;
+}
+
+.sitePreloaderBackdrop {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background-color: #f6f5f2;
+  will-change: opacity;
+}
+
+.sitePreloaderStage {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: min(86vw, 560px);
+  padding: 24px 16px;
+  overflow: visible;
+}
+
+.sitePreloaderLogoWrap {
+  position: relative;
+  width: 100%;
+  overflow: visible;
+}
+
+.sitePreloaderDotExpand {
+  position: absolute;
+  left: 60.38%;
+  top: 59.46%;
+  z-index: 5;
+  width: 20px;
+  height: 20px;
+  margin-left: -10px;
+  margin-top: -10px;
+  border-radius: 50%;
+  background-color: #e91d25;
+  opacity: 0;
+  pointer-events: none;
+  transform-origin: center center;
+  will-change: transform, opacity;
+}
+
+.sitePreloaderSvg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.sitePreloaderSvg .pl-t-pillar,
+.sitePreloaderSvg .pl-t-cap,
+.sitePreloaderSvg .pl-t-letter,
+.sitePreloaderSvg .pl-r-letter,
+.sitePreloaderSvg .pl-roof,
+.sitePreloaderSvg .pl-tagline {
+  opacity: 0;
+  transform-box: fill-box;
+  will-change: transform, opacity;
+}
+
+.sitePreloaderSvg .pl-dot {
+  transform-box: fill-box;
+  transform-origin: center center;
+  will-change: transform, opacity;
+}
+
+.sitePreloaderRuleTrack {
+  position: relative;
+  width: 100%;
+  height: 2px;
+  margin-top: 18px;
+  overflow: hidden;
+  background-color: rgba(42, 51, 129, 0.1);
+  border-radius: 2px;
+}
+
+.sitePreloaderRuleFill {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, #df1f28 0%, #2a3381 55%, #df1f28 100%);
+  transform-origin: left center;
+  transform: scaleX(0);
+  will-change: transform, opacity;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sitePreloader {
+    display: none;
+  }
+}
+/* Preloader End Here */

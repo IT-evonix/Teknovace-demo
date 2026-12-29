@@ -1,0 +1,15 @@
+---
+description: Strict bug-fixing workflow
+alwaysApply: false
+---
+
+Goal: Fix only the reported bug.
+
+Workflow:
+1. Read error and identify relevant files.
+2. Read only those files and their direct dependencies.
+3. Find root cause.
+4. Fix.
+5. Verify no side effects and stop.
+
+Avoid project-wide scans. Never refactor unrelated code.

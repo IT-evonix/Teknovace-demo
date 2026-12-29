@@ -1,0 +1,13 @@
+---
+description: Feature implementation workflow
+alwaysApply: false
+---
+
+Goal: Implement requested feature.
+
+Workflow:
+1. Understand requirement.
+2. Identify affected files.
+3. Modify only necessary files.
+4. Reuse existing code.
+5. Explain changed files.

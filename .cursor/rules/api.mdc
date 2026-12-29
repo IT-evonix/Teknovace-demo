@@ -1,0 +1,22 @@
+---
+description: Rules when working on backend APIs
+globs: ["**/routes/**", "**/controllers/**", "**/services/**", "**/repositories/**", "**/api/**"]
+alwaysApply: false
+---
+
+When working on APIs:
+Read:
+- Route
+- Controller
+- Service
+- Repository
+
+Ignore:
+- Frontend
+- Tests
+- Docs
+
+Return:
+- Updated code
+- Validation
+- Error handling

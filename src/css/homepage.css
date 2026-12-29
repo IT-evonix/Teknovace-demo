@@ -1,0 +1,646 @@
+/* Areas of Expertise Start Here */
+.AreasofExpertiseMain {
+  padding: 60px 0px;
+}
+
+.AreasofExpertiseDesktop {
+  display: block;
+}
+
+.AreasofExpertiseMobileSlider {
+  display: none;
+}
+
+.AreasofExpertiseinner {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.AreasofExpertiseBox {
+  position: relative;
+  min-width: 0;
+  overflow: hidden;
+  border-radius: 20px;
+  background: #162033;
+  box-shadow: 0 14px 36px rgba(22, 32, 51, 0.12);
+}
+
+.AreasofExpertiseLink {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
+.AreasofExpertiseLink:focus-visible {
+  outline: 2px solid var(--button-red-color);
+  outline-offset: -2px;
+}
+
+.AreasofExpertiseImage {
+  position: relative;
+  aspect-ratio: 533 / 746;
+  overflow: hidden;
+}
+
+.AreasofExpertiseImage::after {
+  content: "";
+  background: linear-gradient(#0000 42%, #0a121f 100%);
+  position: absolute;
+  inset: 0;
+  height: 60%;
+  bottom: 0;
+  top: inherit;
+}
+
+.AreasofExpertiseImage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.45s ease;
+}
+
+.AreasofExpertiseContent {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 1;
+  padding: 24px;
+  color: #ffffff;
+}
+
+.AreasofExpertiseContent h3 {
+  margin: 0;
+  font-size: 21px;
+  font-family: var(--font-primary);
+  font-weight: var(--font-medium);
+  position: relative;
+  transition-duration: 0.3s;
+}
+
+.AreasofExpertiseBox:hover .AreasofExpertiseContent h3 {
+  margin: -20px 0 0 0;
+}
+
+.AreasofExpertiseBox h3::after {
+  content: "";
+  background-color: #de262b;
+  border-radius: 110px;
+  width: 0%;
+  height: 2px;
+  transition-duration: 0.3s;
+  position: absolute;
+  bottom: -10px;
+  left: 2px;
+}
+
+.AreasofExpertiseBox:hover h3::after {
+  width: 50px;
+}
+
+.AreasofExpertiseLink::after {
+  content: "";
+  background-color: #de262b;
+  opacity: 0.5;
+  border-radius: 110%;
+  width: 100px;
+  height: 100px;
+  transition-duration: 0.8s;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  margin: 0px 0px -100px -60px;
+}
+
+.AreasofExpertiseBox:hover .AreasofExpertiseLink::after {
+  opacity: 0;
+  width: 600px;
+  height: 600px;
+  margin: 0 0 -60px -140px;
+}
+
+.AreasofExpertiseBox:hover .AreasofExpertiseImage img {
+  transform: scale(1.1);
+}
+
+/* 4-BOX-ONSCROLL-ANIMATION-START */
+.AreasofExpertiseBox {
+  opacity: 0;
+  transform: translateY(900px);
+  transition:
+    opacity 1s ease,
+    transform 1s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.AreasofExpertiseBox.expertise-animate {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* 4-BOX-ONSCROLL-ANIMATION-END */
+
+/* Areas of Expertise End Here */
+
+/* Teknovace Difference Start Here */
+.TeknovaceDifferenceMain {
+  padding: 60px 0px;
+  background: #ffffff;
+}
+
+.TeknovaceDifferenceContainer {
+  overflow: hidden;
+  border-radius: var(--spacing-md);
+}
+
+.TeknovaceDifferenceBanner {
+  position: relative;
+  min-height: 330px;
+  overflow: hidden;
+  border-radius: var(--spacing-md);
+  background: #1d1d1d;
+}
+
+.TeknovaceDifferenceBanner>img {
+  object-fit: cover;
+  object-position: 62% center;
+}
+
+.TeknovaceDifferenceSheen {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: linear-gradient(115deg,
+      transparent 0%,
+      transparent 38%,
+      rgba(255, 255, 255, 0.28) 50%,
+      transparent 62%,
+      transparent 100%);
+  transform: translateX(-130%);
+}
+
+.TeknovaceDifferenceContent {
+  position: relative;
+  z-index: 2;
+  width: 65%;
+  min-height: 330px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 60px 25px 65px 85px;
+  color: #ffffff;
+}
+
+.TeknovaceDifferenceHeading {
+  color: #ffffff;
+  margin: 0px;
+}
+
+.TeknovaceDifferenceContent p {
+  color: rgb(255, 255, 255);
+  font-weight: var(--font-light);
+  font-family: var(--font-primary);
+}
+
+/* Teknovace Difference End Here */
+
+/* Our Trusted Partners Start Here */
+.OurTrustedPartnersSection {
+  padding: 60px 0 60px 0;
+  background: #ffffff;
+}
+
+.OurTrustedPartnersSwiper {
+  padding-bottom: 8px;
+}
+
+.OurTrustedPartnersSwiper .swiper-wrapper {
+  align-items: stretch;
+}
+
+.OurTrustedPartnersSwiper .swiper-slide {
+  height: auto;
+  padding: 0px 0px 30px 0px;
+}
+
+.OurTrustedPartnersCard {
+  display: flex;
+  height: 90%;
+  flex-direction: column;
+  border-radius: 20px;
+  background: #f7f7f7;
+  text-align: center;
+}
+
+.OurTrustedPartnersImage {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 15px;
+  aspect-ratio: 500 / 428;
+}
+
+.OurTrustedPartnersImage img {
+  object-fit: cover;
+  transition: transform 0.45s ease;
+}
+
+.OurTrustedPartnersCard:hover .OurTrustedPartnersImage img,
+.OurTrustedPartnersCard:focus-within .OurTrustedPartnersImage img {
+  transform: scale(1.06);
+}
+
+.OurTrustedPartnersContent {
+  display: flex;
+  min-height: 130px;
+  flex: 1;
+  flex-direction: column;
+  align-items: center;
+  padding: 24px 20px 20px;
+}
+
+.OurTrustedPartnersContent h2 {
+  margin: 0;
+  color: #111111;
+  font-family: var(--font-primary);
+  font-size: var(--font-md);
+  font-weight: var(--font-regular);
+  line-height: 1.2;
+  min-height: 50px;
+}
+
+.OurTrustedPartnersReadMore {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: auto;
+  opacity: 0;
+  transform: translateY(0px);
+  pointer-events: none;
+  transition:
+    opacity 0.25s ease,
+    transform 0.3s ease,
+    background-color 0.25s ease,
+    color 0.25s ease;
+}
+
+.OurTrustedPartnersCard:hover .OurTrustedPartnersReadMore,
+.OurTrustedPartnersCard:focus-within .OurTrustedPartnersReadMore {
+  opacity: 1;
+  transform: translateY(35px);
+  pointer-events: auto;
+  background-color: var(--button-red-color);
+  color: #ffffff;
+}
+
+.OurTrustedPartnersControls {
+  display: none;
+}
+
+/* Our Trusted Partners End Here */
+
+/* FAQ Home Start Here */
+.FAQHomeMain {
+  padding: 70px 0px;
+  background: #f8f8f5;
+}
+
+.FAQHomeDivider {
+  height: 1px;
+  margin: 22px 0 42px;
+  background: #d3d3d0;
+}
+
+.FAQHomeItem {
+  border-bottom: 1px solid #dededb;
+}
+
+.FAQHomeQuestion {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 12px 0;
+  color: #141414;
+  cursor: pointer;
+  font-size: var(--font-md);
+  font-family: var(--font-primary);
+  font-weight: var(--font-regular);
+  list-style: none;
+}
+
+.FAQHomeQuestion::-webkit-details-marker {
+  display: none;
+}
+
+.FAQHomeQuestion::marker {
+  content: "";
+}
+
+.FAQHomeQuestion::after {
+  width: 15px;
+  height: 15px;
+  flex: 0 0 15px;
+  background:
+    linear-gradient(currentColor, currentColor) center / 100% 1px no-repeat,
+    linear-gradient(currentColor, currentColor) center / 1px 100% no-repeat;
+  content: "";
+}
+
+.FAQHomeItem[open]>.FAQHomeQuestion {
+  border-bottom: 1px solid #e5e5e2;
+  font-weight: var(--font-medium);
+}
+
+.FAQHomeItem[open]>.FAQHomeQuestion::after {
+  background: linear-gradient(currentColor, currentColor) center / 100% 1px no-repeat;
+}
+
+.FAQHomeAnswer {
+  padding: 20px 0 22px;
+  color: #333333;
+  font-family: var(--font-primary);
+  font-size: 17px;
+  font-weight: var(--font-light);
+  line-height: 1.5;
+}
+
+.FAQHomeAnswer p:last-child {
+  margin-bottom: 0;
+}
+.FAQHomeHeadingClip {
+    overflow: hidden;
+  }
+  .FAQHomeDivider {
+    transform-origin: center center;
+  }
+  .FAQHomeQuestion::after {
+    display: none;
+  }
+  .FAQHomeIcon {
+    position: relative;
+    width: 15px;
+    height: 15px;
+    flex: 0 0 15px;
+  }
+  .FAQHomeIconBar {
+    position: absolute;
+    background: currentColor;
+  }
+  .FAQHomeIconBarH {
+    left: 0;
+    top: 7px;
+    width: 15px;
+    height: 1px;
+  }
+  .FAQHomeIconBarV {
+    left: 7px;
+    top: 0;
+    width: 1px;
+    height: 15px;
+    transform-origin: center center;
+  }
+  .FAQHomeItem[open] .FAQHomeIconBarV {
+    transform: scaleY(0);
+  }
+  .FAQHomeAnswer {
+    overflow: hidden;
+  }
+/* FAQ Home End Here */
+
+/* Homepage Responsive Start Here */
+@media (max-width: 1099.98px) {
+
+  /* Areas of Expertise Start Here */
+  .AreasofExpertiseinner {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  /* Areas of Expertise End Here */
+}
+
+@media (max-width: 991.98px) {
+
+  /* Section Heading Start Here */
+  .heading {
+    font-size: 25px;
+  }
+
+  /* Section Heading End Here */
+
+
+  /* Our Trusted Partners Start Here */
+  .OurTrustedPartnersControls {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 12px;
+  }
+
+  .OurTrustedPartnersArrow {
+    display: grid;
+    width: 42px;
+    height: 42px;
+    place-items: center;
+    padding: 0;
+    border: 1px solid var(--button-red-color);
+    border-radius: 50%;
+    background: #ffffff;
+    color: var(--button-red-color);
+    cursor: pointer;
+    transition:
+      background-color 0.2s ease,
+      color 0.2s ease;
+  }
+
+  .OurTrustedPartnersArrow:hover {
+    background: var(--button-red-color);
+    color: #ffffff;
+  }
+
+  .OurTrustedPartnersArrow svg {
+    width: 20px;
+    height: 20px;
+    fill: none;
+    stroke: currentColor;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-width: 2;
+  }
+
+  .OurTrustedPartnersSwiper .swiper-slide {
+    padding: 0px;
+  }
+
+  .OurTrustedPartnersCard {
+    height: 100%;
+  }
+
+  .OurTrustedPartnersContent {
+    padding: 12px;
+  }
+
+  /* Our Trusted Partners End Here */
+}
+
+@media (max-width: 767.98px) {
+
+  /* Section Spaceings Start Here */
+  .SiteFooterLocations {
+    padding: 40px 0 40px 0;
+  }
+
+  .TeknovaceDifferenceMain {
+    padding: 20px 0 20px 0;
+  }
+
+  .AreasofExpertiseMain {
+    padding: 40px 0 20px 0;
+  }
+
+  /* Section Spaceings End Here */
+
+
+  /* Areas of Expertise Start Here */
+  .AreasofExpertiseinner {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .AreasofExpertiseContent {
+    padding: 20px;
+  }
+
+  /* Areas of Expertise End Here */
+
+  /* Teknovace Difference Start Here */
+  .TeknovaceDifferenceBanner {
+    min-height: 420px;
+  }
+
+  .TeknovaceDifferenceContent {
+    width: 100%;
+    min-height: 420px;
+    padding: 32px 24px;
+  }
+
+  .TeknovaceDifferenceHeading {
+    font-size: 25px;
+  }
+
+  /* Teknovace Difference End Here */
+
+  /* FAQ Home Start Here */
+  .FAQHomeMain {
+    padding: 30px 0 48px;
+  }
+
+  .FAQHomeDivider {
+    margin: 10px 0 18px;
+  }
+
+  .FAQHomeQuestion {
+    gap: 16px;
+    padding: 15px 0;
+  }
+
+  .FAQHomeAnswer {
+    padding: 16px 0 20px;
+    font-size: 16px;
+  }
+
+  .FAQHomeAnswer p {
+    margin-bottom: 16px;
+  }
+
+  /* FAQ Home End Here */
+}
+
+@media (max-width: 575.98px) {
+
+  /* Areas of Expertise Mobile Slider Start Here */
+  .AreasofExpertiseDesktop {
+    display: none;
+  }
+
+  .AreasofExpertiseMobileSlider {
+    display: block;
+  }
+
+  .AreasofExpertiseMobileSlider .AreasofExpertiseBox {
+    opacity: 1;
+    transform: none;
+  }
+
+  .AreasofExpertiseSwiper {
+    padding-bottom: 4px;
+  }
+
+  .AreasofExpertiseSwiper .swiper-pagination {
+    position: relative;
+    bottom: 0;
+    margin: 20px 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+  }
+
+  .AreasofExpertiseSwiper .swiper-pagination-bullet {
+    width: 13px;
+    height: 10px;
+    margin: 0 !important;
+    background: #c7ccd4;
+    opacity: 1;
+    border-radius: 999px;
+    transition:
+      width 0.3s ease,
+      background-color 0.3s ease;
+  }
+
+  .AreasofExpertiseSwiper .swiper-pagination-bullet-active {
+    width: 25px;
+    background: var(--button-red-color);
+  }
+
+  /* Areas of Expertise Mobile Slider End Here */
+
+  /* Our Trusted Partners Start Here */
+  .OurTrustedPartnersSection {
+    padding: 20px 0 40px;
+  }
+
+  .OurTrustedPartnersContent {
+    min-height: inherit;
+  }
+
+  .OurTrustedPartnersContent h2 {
+    font-size: 20px;
+  }
+
+  /* Our Trusted Partners End Here */
+}
+
+@media (max-width: 479.98px) {
+
+  /* FAQ Home Start Here */
+  .FAQHomeQuestion {
+    font-size: 17px;
+  }
+
+  /* FAQ Home End Here */
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  /* Areas of Expertise Reduced Motion Start Here */
+  .AreasofExpertiseBox {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  /* Areas of Expertise Reduced Motion End Here */
+}
+
+/* Homepage Responsive End Here */

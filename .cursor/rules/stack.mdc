@@ -1,0 +1,29 @@
+---
+description: Project tech stack, coding style, API, database, and testing rules
+alwaysApply: true
+---
+
+Technology Stack
+Frontend: Next.js, React, TypeScript, TailwindCSS
+Backend: Node.js, Express, PostgreSQL, Prisma
+
+Coding Style:
+- Functional components only.
+- Use async/await.
+- No nested callbacks.
+- Keep functions under 80 lines.
+- Reuse components.
+- Prefer composition.
+- Use existing helper functions.
+
+API:
+- Don’t modify API contracts unless requested.
+- Keep validation consistent.
+- Return standard response format.
+
+Database:
+- Never change schema without permission.
+- Never generate migrations automatically.
+
+Testing:
+- Don’t create tests unless requested.
